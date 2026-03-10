@@ -1,0 +1,46 @@
+export default function Home() {
+  return (
+    <div style={{fontFamily:"Arial", background:"#f2f2f2"}}>
+
+      <header style={{background:"#b30000", color:"white", padding:"15px"}}>
+        <h1>Raskoti BS Khabar</h1>
+      </header>
+
+      <nav style={{background:"#222", padding:"10px"}}>
+        <a href="#" style={{color:"white", marginRight:"15px"}}>Home</a>
+        <a href="#" style={{color:"white", marginRight:"15px"}}>राजनीति</a>
+        <a href="#" style={{color:"white", marginRight:"15px"}}>समाज</a>
+        <a href="#" style={{color:"white", marginRight:"15px"}}>खेलकुद</a>
+        <a href="#" style={{color:"white"}}>सम्पर्क</a>
+      </nav>
+
+      <div style={{padding:"20px"}}>
+
+        <h2>मुख्य समाचार</h2>
+        <img src="https://picsum.photos/800/300" width="100%" />
+        <p>आजको मुख्य समाचार यहाँ लेख्नुहोस्।</p>
+
+        <hr/>
+
+        <h2>राजनीति</h2>
+        <p>राजनीतिक समाचार यहाँ लेख्नुहोस्।</p>
+
+        <hr/>
+
+        <h2>समाज</h2>
+        <p>समाज सम्बन्धि समाचार यहाँ लेख्नुहोस्।</p>
+
+        <hr/>
+
+        <h2>खेलकुद</h2>
+        <p>खेलकुद समाचार यहाँ लेख्नुहोस्।</p>
+
+      </div>
+
+      <footer style={{background:"#222", color:"white", textAlign:"center", padding:"10px"}}>
+        © 2026 Raskoti BS Khabar
+      </footer>
+
+    </div>
+  );
+}
